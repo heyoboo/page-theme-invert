@@ -5,3 +5,11 @@ html.ext-css {
 html.ext-css img {
   filter: invert(1) contrast(1);
 }
+
+html.ext-css video {
+  filter: invert(1) contrast(1);
+}
+
+html.ext-css iframe {
+  filter: invert(1) contrast(1);
+}
